@@ -3,7 +3,7 @@
 **Universidad EAFIT — Escuela de Ciencias Aplicadas e Ingeniería**  
 **Asignatura:** SI3003 – Inteligencia Artificial (Periodo 2026-1)  
 **Profesor:** Jorge Iván Padilla Buriticá  
-**Autores:** Juan Camilo Gómez Jiménez y Pablo Arango  
+**Autores:** Juan Camilo Gómez Jiménez y Pablo Arango Castaño
 **Repositorio Oficial:** https://github.com/jcgomezj/si3003-aire-agente  
 
 Proyecto final integrador que desarrolla la opción **3.1 Agente de calidad del aire del Valle de Aburrá**, combinando técnicas clásicas de IA (Parte 1) con un agente conversacional basado en LLM, RAG y *tool calling* (Parte 2) en un dashboard interactivo en Streamlit.
